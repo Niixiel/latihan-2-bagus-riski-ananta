@@ -1,6 +1,11 @@
+import 'package:anu_flutter/container1.dart';
+import 'package:anu_flutter/container2.dart';
+import 'package:anu_flutter/container3.dart';
 import 'package:anu_flutter/nomor4.dart';
 import 'package:anu_flutter/nomor5.dart';
 import 'package:anu_flutter/row.dart';
+import 'package:anu_flutter/semua_widget_text.dart';
+import 'package:anu_flutter/widget_gambar_icon.dart';
 import 'package:flutter/material.dart';
 import 'package:anu_flutter/hellos.dart';
 import 'package:anu_flutter/column.dart';
@@ -18,7 +23,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Flutter Demo',
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: No2(),
+      home: Wid2(),
     );
   }
 }
